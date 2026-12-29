@@ -389,6 +389,28 @@
    "lon": 30.52
   },
   {
+   "id": "w-newsmeter-2026-india-leadership-deepfakes",
+   "board": "worst",
+   "title": "Year review finds eight AI-manipulated videos put false words in the mouths of India's top political and military leaders",
+   "platform": "News & research",
+   "category": "Military deepfake",
+   "date": "2026-12-26",
+   "reach": "reach not published; eight videos reviewed",
+   "heat": 2,
+   "summary": "NewsMeter reviewed eight of its 2026 fact-checks and found AI-manipulated videos falsely attributing statements on military setbacks, border tensions and government failures to leaders including Prime Minister Modi, Defence Minister Rajnath Singh and senior army officers. All eight were shared by social media handles based outside India.",
+   "nova_take": "The pattern is steady. A real leader, a false admission of military failure, and an account in another country. Check the ministry before you believe a general's confession.",
+   "source_name": "NewsMeter",
+   "source_url": "https://newsmeter.in/fact-check/year-in-review-2026-how-ai-deepfakes-targeted-indias-political-and-military-leadership-782102",
+   "first_seen": "2026-12-29",
+   "loss_usd": 0,
+   "views": 0,
+   "engagements": 0,
+   "place": "New Delhi",
+   "country": "India",
+   "lat": 28.61,
+   "lon": 77.21
+  },
+  {
    "id": "w-kolkata-florist-cloned-voice-emergency",
    "board": "worst",
    "title": "Cloned voice of an acquaintance tricks a Kolkata florist into paying about $1,330 for a fake child emergency",
@@ -3789,6 +3811,28 @@
    "country": "South Africa",
    "lat": -26.2,
    "lon": 28.05
+  },
+  {
+   "id": "w-fideuram-cloned-lawyer-voice-108m",
+   "board": "worst",
+   "title": "Fake CEO messages and a cloned lawyer's voice take $108 million from Italian private bank Fideuram",
+   "platform": "News & research",
+   "category": "Voice clone fraud",
+   "date": "2026-09-25",
+   "reach": "about $108 million (€95 million) stolen; about $60 million (€53 million) recovered and about $41 million (€36 million) still missing, according to two Reuters sources",
+   "heat": 4,
+   "summary": "Reuters reported on Sept 25 that fraudsters stole about $108 million (€95 million) from Fideuram, Intesa Sanpaolo's private banking arm, citing two sources. A WhatsApp message posing as Intesa's CEO was followed by a call that used AI to copy a senior lawyer's voice; more than half the money was later recovered.",
+   "nova_take": "One message and one familiar voice moved a bank's money overseas. A second voice on the line is not a second check. Call back on a number you already hold before any transfer.",
+   "source_name": "Yahoo News UK (Reuters)",
+   "source_url": "https://uk.news.yahoo.com/ai-messaging-scam-costs-italys-155116595.html",
+   "first_seen": "2026-09-25",
+   "loss_usd": 108000000,
+   "views": 0,
+   "engagements": 0,
+   "place": "Milan",
+   "country": "Italy",
+   "lat": 45.46,
+   "lon": 9.19
   }
  ],
  "knowledge": [
@@ -4787,7 +4831,7 @@
    "verdict": "AI fakes can now pass as Calgary's police chief, make Pakistan's army chief admit negligence and invent Havana crowds pleading with Trump.",
    "worst_count": 6,
    "best_count": 6,
-   "new_items": 6,
+   "new_items": 8,
    "retired_items": 4,
    "worst_heat": 2.8,
    "best_heat": 2.2
