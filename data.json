@@ -279,6 +279,28 @@
  ],
  "archive": [
   {
+   "id": "w-andhra-cid-deepfake-videos-cm-naidu",
+   "board": "worst",
+   "title": "Andhra Pradesh CID opens a case over AI deepfake videos of the chief minister, deputy chief minister and IT minister",
+   "platform": "News & research",
+   "category": "Political deepfake",
+   "date": "2026-12-28",
+   "reach": "circulated on social media platforms, according to the complaint (The Hans India); views not published",
+   "heat": 2,
+   "summary": "Ruling TDP leaders filed a written complaint with Andhra Pradesh's CID over AI and deepfake-generated fabricated videos of Chief Minister N Chandrababu Naidu, Deputy Chief Minister Pawan Kalyan and IT Minister Nara Lokesh. The CID registered a case and plans to seek help abroad through MLAT and may pursue Look Out Circulars and INTERPOL Red Notices.",
+   "nova_take": "Three of a state's top officials are now faked at once, and the police response has to cross borders. A deepfake of a government is a case for investigators, not only for fact-checkers.",
+   "source_name": "The Hans India",
+   "source_url": "https://www.thehansindia.com/news/cities/guntur/case-registered-over-deep-fake-videos-on-cm-pawan-lokesh-1156965",
+   "first_seen": "2026-12-29",
+   "loss_usd": 0,
+   "views": 0,
+   "engagements": 0,
+   "place": "Mangalagiri",
+   "country": "India",
+   "lat": 16.43,
+   "lon": 80.57
+  },
+  {
    "id": "w-milei-fake-tn-suicide-ai-frame",
    "board": "worst",
    "title": "AI-made frame dressed as Argentine channel TN falsely reports President Milei's suicide on X",
@@ -4827,11 +4849,11 @@
   },
   {
    "date": "2026-12-29",
-   "updated_at": "2026-12-29T17:00:00Z",
+   "updated_at": "2026-12-29T18:00:00Z",
    "verdict": "AI fakes can now pass as Calgary's police chief, make Pakistan's army chief admit negligence and invent Havana crowds pleading with Trump.",
    "worst_count": 6,
    "best_count": 6,
-   "new_items": 8,
+   "new_items": 9,
    "retired_items": 4,
    "worst_heat": 2.8,
    "best_heat": 2.2
