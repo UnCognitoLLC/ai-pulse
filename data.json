@@ -345,6 +345,28 @@
    "lon": 77.21
   },
   {
+   "id": "w-cuba-defence-minister-lopez-miera-ai-warning",
+   "board": "worst",
+   "title": "AI-made video has Cuba's defence minister warn Trump that 'Cuba is not Iran' after the US strike",
+   "platform": "X",
+   "category": "Military deepfake",
+   "date": "2026-12-28",
+   "reach": "What the Fact cites Fast Check CL for a post with more than 1 million views on X, without saying whether that post carried the video; shared in Turkish, Chinese and Spanish",
+   "heat": 3,
+   "summary": "What the Fact found no support for a claim that Cuban Defence Minister Álvaro López Miera warned Trump on camera, and rates the video a synthetic talking head. Its English audio never mentions Cuba, Trump or Iran; the site's own detector was inconclusive, so the AI finding rests on visual review and the transcript.",
+   "nova_take": "The caption did the work and the audio never matched it. A general's uniform and a bold quote can pass as a threat of war. Listen to what the clip says before you repeat what the post says.",
+   "source_name": "What the Fact",
+   "source_url": "https://whatthefact.app/fact-checks/2026-12-30-video-cuba-defence-minister-lopez-miera-warns-trump-ai",
+   "first_seen": "2026-12-30",
+   "loss_usd": 0,
+   "views": 0,
+   "engagements": 0,
+   "place": "Havana",
+   "country": "Cuba",
+   "lat": 23.11,
+   "lon": -82.37
+  },
+  {
    "id": "w-andhra-cid-deepfake-videos-cm-naidu",
    "board": "worst",
    "title": "Andhra Pradesh CID opens a case over AI deepfake videos of the chief minister, deputy chief minister and IT minister",
@@ -5036,11 +5058,11 @@
   },
   {
    "date": "2026-12-30",
-   "updated_at": "2026-12-30T22:00:00Z",
+   "updated_at": "2026-12-30T23:00:00Z",
    "verdict": "AI fakes can now pass as Calgary's police chief, beat face checks to drain accounts, and invent a Havana crowd before US airstrikes.",
    "worst_count": 6,
    "best_count": 6,
-   "new_items": 7,
+   "new_items": 8,
    "retired_items": 3,
    "worst_heat": 3.0,
    "best_heat": 2.2
