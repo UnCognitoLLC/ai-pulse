@@ -279,6 +279,28 @@
  ],
  "archive": [
   {
+   "id": "w-boom-2026-one-in-three-claims-ai",
+   "board": "worst",
+   "title": "AI sits behind one in three false claims checked by India's BOOM in 2026, and most of its deepfakes are cloned voices over real footage",
+   "platform": "News & research",
+   "category": "Political deepfake",
+   "date": "2026-12-29",
+   "reach": "210 of 617 claims checked Jan 1 to Dec 16, 2026 were AI-led; views of those fakes not published",
+   "heat": 2,
+   "summary": "Fact-checker BOOM counts 210 AI-led claims among the 617 it checked in 2026, up from just over a fifth in 2025 and under a tenth in 2024. Deceptive deepfakes made up 42% of the AI-led claims, most of them cloned voices laid over genuine footage.",
+   "nova_take": "The picture is real and the voice is not. That is now the standard build. Check what was said against the original recording before you act on it.",
+   "source_name": "BOOM",
+   "source_url": "https://www.boomlive.in/explainers/slopaganda-deepfakes-ai-misinformation-india-2026-32745",
+   "first_seen": "2026-12-30",
+   "loss_usd": 0,
+   "views": 0,
+   "engagements": 0,
+   "place": "New Delhi",
+   "country": "India",
+   "lat": 28.61,
+   "lon": 77.21
+  },
+  {
    "id": "w-andhra-cid-deepfake-videos-cm-naidu",
    "board": "worst",
    "title": "Andhra Pradesh CID opens a case over AI deepfake videos of the chief minister, deputy chief minister and IT minister",
@@ -4948,11 +4970,11 @@
   },
   {
    "date": "2026-12-30",
-   "updated_at": "2026-12-30T04:00:00Z",
+   "updated_at": "2026-12-30T05:00:00Z",
    "verdict": "AI fakes can now pass as Calgary's police chief, copy a daughter's voice to take cash, and invent a Havana crowd before US airstrikes.",
    "worst_count": 6,
    "best_count": 6,
-   "new_items": 3,
+   "new_items": 4,
    "retired_items": 2,
    "worst_heat": 3.0,
    "best_heat": 2.2
