@@ -47,6 +47,29 @@
    "rank": 2
   },
   {
+   "id": "w-cordoba-ai-face-check-account-drain",
+   "board": "worst",
+   "rank": 3,
+   "title": "Gang in Argentina uses AI to fake executives' face checks and drains about $368,000 from accounts",
+   "platform": "News & research",
+   "category": "AI harm",
+   "date": "2026-12-28",
+   "reach": "about $368,000 (600 million Argentine pesos) taken; number of victims not published",
+   "heat": 2,
+   "summary": "Infobae reports that a gang investigated in Córdoba took executives' photos from social media and used AI to reproduce the face movements that biometric checks ask for, taking about $368,000 (600 million Argentine pesos). The AI detail comes from unnamed case sources; one man was detained in Córdoba province and four people were detained in Florianópolis, Brazil.",
+   "nova_take": "A face check asks you to move, and AI now moves for you. Public photos were the raw material. Companies need a second approval on a known number before money leaves the account.",
+   "source_name": "Infobae",
+   "source_url": "https://www.infobae.com/sociedad/policiales/2026/12/28/el-truco-con-ia-de-una-banda-de-cordoba-para-vaciar-cuentas-bancarias-que-termino-con-un-botin-de-600-millones-la-pista-en-brasil/",
+   "first_seen": "2026-12-30",
+   "loss_usd": 368098,
+   "views": 0,
+   "engagements": 0,
+   "place": "Córdoba",
+   "country": "Argentina",
+   "lat": -31.42,
+   "lon": -64.18
+  },
+  {
    "loss_usd": 0,
    "views": 0,
    "engagements": 0,
@@ -67,7 +90,7 @@
    "country": "United States",
    "lat": 43.08,
    "lon": -107.29,
-   "rank": 3
+   "rank": 4
   },
   {
    "id": "w-nigeria-tinubu-cloned-voice-ai-posts",
@@ -90,7 +113,7 @@
    "country": "Nigeria",
    "lat": 9.08,
    "lon": 7.4,
-   "rank": 4
+   "rank": 5
   },
   {
    "id": "w-arapiraca-ai-fake-court-hearings",
@@ -113,29 +136,6 @@
    "country": "Brazil",
    "lat": -9.75,
    "lon": -36.66,
-   "rank": 5
-  },
-  {
-   "loss_usd": 3514,
-   "views": 0,
-   "engagements": 0,
-   "first_seen": "2026-12-30",
-   "board": "worst",
-   "platform": "News & research",
-   "id": "w-freising-ai-daughter-voice-3000-euro",
-   "title": "AI-copied voice of a daughter takes about $3,500 from an 80-year-old in Bavaria",
-   "category": "Voice clone fraud",
-   "date": "2026-12-29",
-   "reach": "one victim; about $3,500 (€3,000) handed over in cash at the door",
-   "heat": 2,
-   "summary": "Merkur reports that an 80-year-old in Freising handed about $3,500 (€3,000) to a stranger at the door after a call in what sounded like his daughter's voice. Police assume the voice was AI-generated; the report gives no date for the call.",
-   "nova_take": "The voice made the call believable and a courier took the cash. Hang up, call your daughter on the number you already have, and hand nothing to anyone at the door.",
-   "source_name": "Merkur (Freisinger Tagblatt)",
-   "source_url": "https://www.meine-anzeigenzeitung.de/lokales/freising/ki-imitiert-tochter-am-telefon-betrueger-rauben-80-jaehriger-3000-euro-94657301.html",
-   "place": "Freising",
-   "country": "Germany",
-   "lat": 48.4,
-   "lon": 11.75,
    "rank": 6
   },
   {
@@ -278,6 +278,28 @@
   }
  ],
  "archive": [
+  {
+   "loss_usd": 3514,
+   "views": 0,
+   "engagements": 0,
+   "first_seen": "2026-12-30",
+   "board": "worst",
+   "platform": "News & research",
+   "id": "w-freising-ai-daughter-voice-3000-euro",
+   "title": "AI-copied voice of a daughter takes about $3,500 from an 80-year-old in Bavaria",
+   "category": "Voice clone fraud",
+   "date": "2026-12-29",
+   "reach": "one victim; about $3,500 (€3,000) handed over in cash at the door",
+   "heat": 2,
+   "summary": "Merkur reports that an 80-year-old in Freising handed about $3,500 (€3,000) to a stranger at the door after a call in what sounded like his daughter's voice. Police assume the voice was AI-generated; the report gives no date for the call.",
+   "nova_take": "The voice made the call believable and a courier took the cash. Hang up, call your daughter on the number you already have, and hand nothing to anyone at the door.",
+   "source_name": "Merkur (Freisinger Tagblatt)",
+   "source_url": "https://www.meine-anzeigenzeitung.de/lokales/freising/ki-imitiert-tochter-am-telefon-betrueger-rauben-80-jaehriger-3000-euro-94657301.html",
+   "place": "Freising",
+   "country": "Germany",
+   "lat": 48.4,
+   "lon": 11.75
+  },
   {
    "id": "w-boom-2026-one-in-three-claims-ai",
    "board": "worst",
@@ -4235,7 +4257,7 @@
    "date": "2026-11-26",
    "topic": "Identity checks",
    "insight": "Governments now buy deepfake detection for national digital ID. Live selfie video alone no longer proves who is applying, so detectors are being added to online identity verification before rollout.",
-   "evidence": "Biometric Update (Nov 25): Switzerland awarded ELCA an about $5.2M (CHF 4.44M) direct contract (decision Nov 18) for a Face Deepfake Detector module in Fedpol's online identity verification, after security testing showed AI-generated selfie videos could get past it; no accuracy results published; contract runs Jan 2027 to Mar 2036; NewsBytes (Dec 18): Delhi Police arrested three who used AI-manipulated selfies and videos to pass digital lenders' KYC checks and take about $24,500 (Rs 22.05 lakh) through 11 loans",
+   "evidence": "Biometric Update (Nov 25): Switzerland awarded ELCA an about $5.2M (CHF 4.44M) direct contract (decision Nov 18) for a Face Deepfake Detector module in Fedpol's online identity verification, after security testing showed AI-generated selfie videos could get past it; no accuracy results published; contract runs Jan 2027 to Mar 2036; NewsBytes (Dec 18): Delhi Police arrested three who used AI-manipulated selfies and videos to pass digital lenders' KYC checks and take about $24,500 (Rs 22.05 lakh) through 11 loans; Infobae (Dec 28): case sources say a gang investigated in Córdoba, Argentina, used AI to reproduce the face movements a biometric check asks for, from executives' social media photos, and took about $368,000 (600 million Argentine pesos)",
    "confidence": "High"
   },
   {
@@ -4992,12 +5014,12 @@
   },
   {
    "date": "2026-12-30",
-   "updated_at": "2026-12-30T17:00:00Z",
-   "verdict": "AI fakes can now pass as Calgary's police chief, copy a daughter's voice to take cash, and invent a Havana crowd before US airstrikes.",
+   "updated_at": "2026-12-30T18:00:00Z",
+   "verdict": "AI fakes can now pass as Calgary's police chief, beat face checks to drain accounts, and invent a Havana crowd before US airstrikes.",
    "worst_count": 6,
    "best_count": 6,
-   "new_items": 5,
-   "retired_items": 2,
+   "new_items": 6,
+   "retired_items": 3,
    "worst_heat": 3.0,
    "best_heat": 2.2
   }
