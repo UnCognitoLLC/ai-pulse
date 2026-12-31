@@ -279,6 +279,28 @@
  ],
  "archive": [
   {
+   "id": "w-tasnim-trump-assassination-ai-video",
+   "board": "worst",
+   "title": "Iran's IRGC-linked Tasnim news agency shares AI-made video threatening Trump with assassination",
+   "platform": "News & research",
+   "category": "Political deepfake",
+   "date": "2026-12-30",
+   "reach": "reach not published",
+   "heat": 2,
+   "summary": "The Jerusalem Post reports that Tasnim, a news agency linked to Iran's Revolutionary Guards, shared an AI-generated video on Dec 30 that threatens US President Donald Trump and includes an AI-generated image of him lying dead. It was posted to mark the anniversary of Qasem Soleimani's killing.",
+   "nova_take": "A state-linked news agency now uses AI video to threaten a sitting president. Synthetic footage of a leader's death can travel without its label. Confirm news like this with an official source before you act on it.",
+   "source_name": "The Jerusalem Post",
+   "source_url": "https://www.jpost.com/middle-east/iran-news/article-919882",
+   "first_seen": "2026-12-31",
+   "loss_usd": 0,
+   "views": 0,
+   "engagements": 0,
+   "place": "Washington",
+   "country": "United States",
+   "lat": 38.91,
+   "lon": -77.04
+  },
+  {
    "id": "w-mann-7news-farmhouse-ai-voiceover",
    "board": "worst",
    "title": "AI voiceover turns a 2023 Australian news report into a fake story about Punjab chief minister's 'lavish farmhouse'",
@@ -5157,11 +5179,11 @@
   },
   {
    "date": "2026-12-31",
-   "updated_at": "2026-12-31T03:00:00Z",
+   "updated_at": "2026-12-31T04:00:00Z",
    "verdict": "AI fakes can now pass as Calgary's police chief, beat face checks to drain accounts, and invent a Havana crowd before US airstrikes.",
    "worst_count": 6,
    "best_count": 6,
-   "new_items": 4,
+   "new_items": 5,
    "retired_items": 0,
    "worst_heat": 3.0,
    "best_heat": 2.2
