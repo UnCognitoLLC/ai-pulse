@@ -477,6 +477,28 @@
    "lon": -82.37
   },
   {
+   "id": "w-tariq-jameel-imran-khan-ai-prayer",
+   "board": "worst",
+   "title": "AI video has Pakistani cleric Tariq Jameel pray for Imran Khan's release and passes 2.5 million TikTok views",
+   "platform": "TikTok",
+   "category": "Political deepfake",
+   "date": "2026-12-28",
+   "reach": "more than 2.5 million views on one TikTok post (iVerify Pakistan, cited by Soch); 17 Facebook posts with over 93,000 reactions, 4,700 comments and 13,500 shares by Dec 30 (Soch Fact Check)",
+   "heat": 4,
+   "summary": "Soch Fact Check found that a video of Maulana Tariq Jameel praying for Imran Khan's release, shared around the opening of a Karachi hospital, is AI-generated. Google's SynthID detector found a Google AI watermark in both versions, and several audio detectors flagged the voice, though Hive found no AI speech in one version.",
+   "nova_take": "A trusted preacher's voice carries weight that a politician's does not. This fake turns that trust into a political message. Check the speaker's own official page before you share a prayer or a plea.",
+   "source_name": "Soch Fact Check",
+   "source_url": "https://www.sochfactcheck.com/video-of-tariq-jameel-praying-for-imran-khan-is-ai-generated/",
+   "first_seen": "2026-12-31",
+   "loss_usd": 0,
+   "views": 2500000,
+   "engagements": 111200,
+   "place": "Karachi",
+   "country": "Pakistan",
+   "lat": 24.86,
+   "lon": 67.01
+  },
+  {
    "id": "w-cuba-defence-minister-lopez-miera-ai-warning",
    "board": "worst",
    "title": "AI-made video has Cuba's defence minister warn Trump that 'Cuba is not Iran' after the US strike",
@@ -5245,11 +5267,11 @@
   },
   {
    "date": "2026-12-31",
-   "updated_at": "2026-12-31T18:00:00Z",
+   "updated_at": "2026-12-31T19:00:00Z",
    "verdict": "AI fakes can now pass as Calgary's police chief, beat face checks to drain accounts, and invent a Havana crowd before US airstrikes.",
    "worst_count": 6,
    "best_count": 6,
-   "new_items": 8,
+   "new_items": 9,
    "retired_items": 0,
    "worst_heat": 3.0,
    "best_heat": 2.2
