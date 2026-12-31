@@ -279,6 +279,28 @@
  ],
  "archive": [
   {
+   "id": "w-jaishankar-proxy-wars-ai-audio",
+   "board": "worst",
+   "title": "AI video has India's foreign minister say India is waging proxy wars in Pakistan",
+   "platform": "News & research",
+   "category": "Political deepfake",
+   "date": "2026-12-31",
+   "reach": "reach not published",
+   "heat": 2,
+   "summary": "BOOM reported on Dec 31 that a video of External Affairs Minister S. Jaishankar claiming India was waging proxy wars in Pakistan is AI-made. The clip carries an India Today logo and a Dec 21 date stamp, but the original India Today livestream has no such remark, and Hiya's voice detector scored the audio 3 out of 100 for authenticity.",
+   "nova_take": "This fake voice confesses to covert war against a nuclear-armed neighbor. A news logo and a date stamp make it look official, and neither one proves a word was spoken.",
+   "source_name": "BOOM",
+   "source_url": "https://www.boomlive.in/fact-check/video-of-mea-spokesperson-regretting-giving-sheikh-hasina-refuge-is-ai-32756",
+   "first_seen": "2026-12-31",
+   "loss_usd": 0,
+   "views": 0,
+   "engagements": 0,
+   "place": "New Delhi",
+   "country": "India",
+   "lat": 28.61,
+   "lon": 77.21
+  },
+  {
    "id": "w-jaiswal-hasina-pakistan-ai-voice",
    "board": "worst",
    "title": "AI voice makes India's foreign ministry spokesperson say support for Sheikh Hasina benefited Pakistan",
@@ -5201,11 +5223,11 @@
   },
   {
    "date": "2026-12-31",
-   "updated_at": "2026-12-31T11:00:00Z",
+   "updated_at": "2026-12-31T12:00:00Z",
    "verdict": "AI fakes can now pass as Calgary's police chief, beat face checks to drain accounts, and invent a Havana crowd before US airstrikes.",
    "worst_count": 6,
    "best_count": 6,
-   "new_items": 6,
+   "new_items": 7,
    "retired_items": 0,
    "worst_heat": 3.0,
    "best_heat": 2.2
