@@ -102,7 +102,7 @@
    "reach": "16,659,929 engagements across 1,609 AI-made or manipulated posts on Facebook, Instagram and Threads, Jan 2025 to Dec 25, 2026; 312 political posts drew 2,198,206 engagements (Platform Times analysis)",
    "heat": 3,
    "summary": "A Platform Times analysis of 1,609 AI-generated or manipulated posts on Meta platforms counts 16.66 million engagements, with fakes critical of the government drawing far more than pro-government ones. Fact-checker Dubawa found an activist's real footage paired with an AI-cloned voice falsely attributed to President Tinubu.",
-   "nova_take": "Nigeria votes in 2027, and its president's voice is already being cloned onto real footage. A fake that borrows real video carries the trust of the original. Voters hear the leader, not the edit.",
+   "nova_take": "Nigeria votes on January 16, and its president's voice is already being cloned onto real footage. A fake that borrows real video carries the trust of the original. Voters hear the leader, not the edit.",
    "source_name": "Platform Times",
    "source_url": "https://platformtimes.com.ng/how-nigerians-cloned-tinubu-obi-others-to-generate-over-16-million-engagements-on-meta",
    "first_seen": "2026-12-28",
@@ -147,7 +147,7 @@
    "date": "2026-12-22",
    "reach": "22 workers rescued and 6 suspects arrested; number of victims and losses not published",
    "heat": 3,
-   "summary": "On Dec 22 the NBI raided a house in Angeles City, Pampanga, arrested six Taiwanese nationals and rescued 22 workers, 14 Filipinos and eight Africans, who say they were forced to pose as FBI and US police officers in rooms dressed as American police offices. The NBI says the hub targeted Americans, and the Taipei Times reports that agents seized computers with AI software that alters faces and voices; no losses were reported.",
+   "summary": "On Dec 22 the NBI raided a house in Angeles City, Pampanga, arrested six Taiwanese nationals and rescued 22 workers, 14 Filipinos and eight Africans, who say they were forced to pose as FBI and US police officers. Focus Taiwan reports a three-step script, from fake FCC staff to fake Washington police to fake prosecutors, that told Americans to move bank deposits to 'supervision' accounts; agents seized computers with AI software that alters faces and voices, and the case is with city prosecutors.",
    "nova_take": "A badge on a video call proves nothing now. The 'FBI agent' on screen can be a captive worker wearing someone else's face, and the targets were American families.",
    "source_name": "Philippine Daily Inquirer",
    "source_url": "https://globalnation.inquirer.net/353598/nbi-busts-ai-deepfake-scam-hub-in-pampanga-6-taiwanese-nabbed",
@@ -278,6 +278,28 @@
   }
  ],
  "archive": [
+  {
+   "id": "w-mann-7news-farmhouse-ai-voiceover",
+   "board": "worst",
+   "title": "AI voiceover turns a 2023 Australian news report into a fake story about Punjab chief minister's 'lavish farmhouse'",
+   "platform": "Facebook",
+   "category": "Political deepfake",
+   "date": "2026-12-30",
+   "reach": "reach not published",
+   "heat": 2,
+   "summary": "NewsMeter found that a 75-second clip styled as a 7NEWS Australia report on a farmhouse owned by Punjab Chief Minister Bhagwant Mann is manipulated. The real December 2023 report on a Brisbane property never mentions him; Hive Moderation flagged AI manipulation in the audio at over 70% confidence and Hiya flagged it too.",
+   "nova_take": "The pictures are real and the accusation is not. A foreign newsroom's logo and a synthetic narrator are enough to invent a corruption story. Check the broadcaster's own site before you share it.",
+   "source_name": "NewsMeter",
+   "source_url": "https://newsmeter.in/fact-check/fact-check-punjab-cm-bhagwant-mann-owns-a-lavish-farmhouse-in-australia-no-video-is-ai-manipulated-782381",
+   "first_seen": "2026-12-31",
+   "loss_usd": 0,
+   "views": 0,
+   "engagements": 0,
+   "place": "Chandigarh",
+   "country": "India",
+   "lat": 30.73,
+   "lon": 76.78
+  },
   {
    "id": "w-cuba-invasion-capture-ai-videos",
    "board": "worst",
@@ -717,6 +739,28 @@
    "country": "Colombia",
    "lat": 4.71,
    "lon": -74.07
+  },
+  {
+   "id": "w-munilla-ai-charity-donation-scam",
+   "board": "worst",
+   "title": "Scam page uses AI-manipulated videos of a Spanish bishop to ask for donations to a supposed children's charity",
+   "platform": "News & research",
+   "category": "Scam ad deepfake",
+   "date": "2026-12-22",
+   "reach": "reach not published; losses not published",
+   "heat": 2,
+   "summary": "Bishop José Ignacio Munilla of Orihuela-Alicante warned on Dec 22 that a fraudulent page uses images and videos of him manipulated with AI to seek donations for a supposed charity for children with disabilities. He filed a complaint with Spain's National Police on Dec 19; the page is hosted abroad and no losses were reported.",
+   "nova_take": "A trusted face and a child in need make people give fast. Donate through the diocese or charity's own site, never through a link under a video.",
+   "source_name": "EWTN Noticias",
+   "source_url": "https://www.ewtnnews.com/es/mundo/espana/munilla-denuncia-estafa-inteligencia-artificial",
+   "first_seen": "2026-12-31",
+   "loss_usd": 0,
+   "views": 0,
+   "engagements": 0,
+   "place": "Orihuela",
+   "country": "Spain",
+   "lat": 38.08,
+   "lon": -0.94
   },
   {
    "id": "b-ukraine-deepfake-bank-staff-poland-ring",
@@ -4213,7 +4257,7 @@
    "date": "2026-11-17",
    "topic": "Re-voiced news footage and anchors",
    "insight": "Attackers take an official's statement from a news agency, keep the footage and logo, and swap the audio and lip movements. The source can be same-day footage or months old. The fake rides the credibility of real news video. The template now hits opposition leaders as well as ministers and security officials, usually with a claim about China or Pakistan. The same template borrows news anchors: deepfakers re-script real broadcast segments with a cloned anchor's voice and face, mostly women journalists, to praise a leader, assign blame or sell a scam. Some of these fakes now get past national broadcasters and air as news; removal is partial and slow, so the fake keeps a broadcaster's credibility after it is exposed. Foreign-run influence operations use the same method at scale, lip-syncing real influencers' faces with AI voices instead of generating whole scenes.",
-   "evidence": "Khirwar clip (NewsMeter, Nov 17): 18-second version with ANI logo matched the 28-second ANI original of Nov 16 in head movement and background but not lips or audio; Kulgam 'false flag' clip built on a columnist's real 2025 interview (Alt News, Nov 14); BOOM (Nov 18): fake Khirwar copy posted on X on Nov 16, the same day as the ANI original; Hiya authenticity score 2/100 Nov 23: BOOM found a fake of BJP president Nitin Nabin built from ANI footage of his Nov 22 speech, re-voiced to say India bowed to China; Nov 23-24: CyberPeace linked the Nabin fake's spread to accounts it called Pakistani propaganda networks; Delhi Police IFSO registered an FIR (tennews.in); Nov 27: Rajnath Singh Rafale fake built from ANI footage of his Nov 25 rally, re-voiced within about two days (The Quint); Nov 28: The Quint found a Congress MP Shaktisinh Gohil clip re-voiced from his own Nov 3 X video about the IDBI Bank sale to claim BJP hid Chinese land occupation (Hive 98.3% AI speech, Hiya flagged); Nov 30: Doval fake built from the Nov 25 Colombo Security Conclave livestream (BOOM); Dec 1: BOOM found the Nagesh Kapoor jet-losses fake was built from ANI footage nearly ten months old (Feb 11 2026), so the template does not need fresh footage | Dec 3: BOOM traced the EU ambassador fake to ANI's Nov 27 interview with him; ANI denied posting it | Merged from 'Both sides cloned' (Nov 30): Congress MP Shaktisinh Gohil re-voiced to claim BJP hid Chinese occupation of 200 km (The Quint, Nov 28); BJP president Nitin Nabin re-voiced to say India bowed to China (BOOM, Nov 23); Rajnath Singh Rafale fake (The Quint, Nov 27); NSA Ajit Doval fake praising China-Pakistan space ties (BOOM, Nov 30) | Merged from 'Borrowed anchors' (Nov 27): Fake Rachel Maddow narration praising Trump, reposted to Truth Social (Nov 23); AFP (Nov 27): Nov 15 X, Facebook and Instagram posts re-scripted a real Nov 10 Sky News segment so presenter Yalda Hakim appeared to accuse Pakistan's Hum Network and its CEO of misconduct; Hive found likely AI-generated speech; tens of thousands of interactions; Hakim called it a deepfake; RSF (Nov 25): of 100 deepfakes targeting journalists' appearance or voice, 74 targeted women; fake Sky News bulletin with Yalda Hakim's voice and likeness passed 350,000 views by Nov 16; a Brazilian TV presenter deepfake reached 420,000+ TikTok views before removal; YouTube channels ran synthetic newsreaders modelled on real journalists; The Quint (Dec 13): Hiya and DeepFake-O-Meter flagged cloned audio of NDTV editor Aditya Raj Kaul re-scripted from a real I24 News interview to blame India for the Reko Diq attack, days after a separate AI video framed India's ambassador to Switzerland for the same attack | Merged from 'Newsrooms fooled' (Dec 15): La Sexta aired an AI face-and-voice clip of Cuba's Díaz-Canel on its Dec 12 evening newscast and pulled it from social media only on Dec 14, leaving it on its website (CiberCuba). | Merged from 'Influence operations' (Nov 10): Storm-1516 on Cleveland 19 and WABI-TV segments; McGill CMTD: ~300 TikTok/Instagram accounts lip-syncing real influencers with AI voices, 22.1M views in three months, likely run outside North America (Nov 12); CP24 (Nov 16): the same network also pushed content on the Alberta referendum, B.C. and Quebec elections and US midterms Dec 24: AFP found an AI video with a cloned voice of CNN anchor Kaitlan Collins questioning whether Trump can trust Modi; Hiya rated the audio 97% likely AI and CNN said it never aired.",
+   "evidence": "Khirwar clip (NewsMeter, Nov 17): 18-second version with ANI logo matched the 28-second ANI original of Nov 16 in head movement and background but not lips or audio; Kulgam 'false flag' clip built on a columnist's real 2025 interview (Alt News, Nov 14); BOOM (Nov 18): fake Khirwar copy posted on X on Nov 16, the same day as the ANI original; Hiya authenticity score 2/100 Nov 23: BOOM found a fake of BJP president Nitin Nabin built from ANI footage of his Nov 22 speech, re-voiced to say India bowed to China; Nov 23-24: CyberPeace linked the Nabin fake's spread to accounts it called Pakistani propaganda networks; Delhi Police IFSO registered an FIR (tennews.in); Nov 27: Rajnath Singh Rafale fake built from ANI footage of his Nov 25 rally, re-voiced within about two days (The Quint); Nov 28: The Quint found a Congress MP Shaktisinh Gohil clip re-voiced from his own Nov 3 X video about the IDBI Bank sale to claim BJP hid Chinese land occupation (Hive 98.3% AI speech, Hiya flagged); Nov 30: Doval fake built from the Nov 25 Colombo Security Conclave livestream (BOOM); Dec 1: BOOM found the Nagesh Kapoor jet-losses fake was built from ANI footage nearly ten months old (Feb 11 2026), so the template does not need fresh footage | Dec 3: BOOM traced the EU ambassador fake to ANI's Nov 27 interview with him; ANI denied posting it | Merged from 'Both sides cloned' (Nov 30): Congress MP Shaktisinh Gohil re-voiced to claim BJP hid Chinese occupation of 200 km (The Quint, Nov 28); BJP president Nitin Nabin re-voiced to say India bowed to China (BOOM, Nov 23); Rajnath Singh Rafale fake (The Quint, Nov 27); NSA Ajit Doval fake praising China-Pakistan space ties (BOOM, Nov 30) | Merged from 'Borrowed anchors' (Nov 27): Fake Rachel Maddow narration praising Trump, reposted to Truth Social (Nov 23); AFP (Nov 27): Nov 15 X, Facebook and Instagram posts re-scripted a real Nov 10 Sky News segment so presenter Yalda Hakim appeared to accuse Pakistan's Hum Network and its CEO of misconduct; Hive found likely AI-generated speech; tens of thousands of interactions; Hakim called it a deepfake; RSF (Nov 25): of 100 deepfakes targeting journalists' appearance or voice, 74 targeted women; fake Sky News bulletin with Yalda Hakim's voice and likeness passed 350,000 views by Nov 16; a Brazilian TV presenter deepfake reached 420,000+ TikTok views before removal; YouTube channels ran synthetic newsreaders modelled on real journalists; The Quint (Dec 13): Hiya and DeepFake-O-Meter flagged cloned audio of NDTV editor Aditya Raj Kaul re-scripted from a real I24 News interview to blame India for the Reko Diq attack, days after a separate AI video framed India's ambassador to Switzerland for the same attack | Merged from 'Newsrooms fooled' (Dec 15): La Sexta aired an AI face-and-voice clip of Cuba's Díaz-Canel on its Dec 12 evening newscast and pulled it from social media only on Dec 14, leaving it on its website (CiberCuba). | Merged from 'Influence operations' (Nov 10): Storm-1516 on Cleveland 19 and WABI-TV segments; McGill CMTD: ~300 TikTok/Instagram accounts lip-syncing real influencers with AI voices, 22.1M views in three months, likely run outside North America (Nov 12); CP24 (Nov 16): the same network also pushed content on the Alberta referendum, B.C. and Quebec elections and US midterms Dec 24: AFP found an AI video with a cloned voice of CNN anchor Kaitlan Collins questioning whether Trump can trust Modi; Hiya rated the audio 97% likely AI and CNN said it never aired. Dec 30: NewsMeter found a December 2023 7NEWS Australia property report given a new voiceover and overlays to accuse Punjab's chief minister of owning a Brisbane farmhouse; Hive flagged the audio at over 70% and Hiya flagged it too.",
    "confidence": "High"
   },
   {
@@ -4467,9 +4511,9 @@
   {
    "id": "k-2026-12-20-1",
    "date": "2026-12-20",
-   "topic": "Small fees, many victims",
-   "insight": "Some deepfake fraud rings now take small fees from many people instead of one large transfer. A cloned professional on video calls charges for a service, and the losses add up across hundreds of victims.",
-   "evidence": "Guardia Civil, Navarra and Lleida (OKDIARIO Navarra, Dec 15): payments often started at about $52 (€49) and averaged about $320 (€299); 18 complainants, more than 300 possible victims, bank movements and losses above about $75,000 (more than €70,000) (w-navarra-cloned-lawyer-video-calls). Dec 28: in Cairns, a dealer whose identity was copied fielded 30 to 40 calls, and at least half of the callers had already paid deposits to the deepfaked 'solicitor' scheme (ABC News).",
+   "topic": "Small fees and illegal services",
+   "insight": "Some deepfake fraud rings now take small fees from many people instead of one large transfer. A cloned professional on video calls charges for a service, and the losses add up across hundreds of victims. Some of the services are illegal in themselves: a deepfaked 'lawyer' offering to wipe driving demerit points leaves victims unable to report the loss without admitting what they tried to buy.",
+   "evidence": "Guardia Civil, Navarra and Lleida (OKDIARIO Navarra, Dec 15): payments often started at about $52 (€49) and averaged about $320 (€299); 18 complainants, more than 300 possible victims, bank movements and losses above about $75,000 (more than €70,000) (w-navarra-cloned-lawyer-video-calls). Dec 28: in Cairns, a dealer whose identity was copied fielded 30 to 40 calls, and at least half of the callers had already paid deposits to the deepfaked 'solicitor' scheme (ABC News). | Merged from k-2026-12-28-1 (Deepfakes sell illegal services): Dec 28: ABC News reports a deepfaked 'British solicitor', built from a real paralegal's videos, sold illegal demerit-point removal to Queensland drivers, alongside a fake TikTok account copying a real Cairns car dealer.",
    "confidence": "High"
   },
   {
@@ -4485,7 +4529,7 @@
    "date": "2026-12-25",
    "topic": "Captive faces",
    "insight": "Deepfake impersonation now runs from scam compounds staffed by trafficked workers. The fake officer on a video call can be a captive forced to wear someone else's face, while the organizers stay off screen.",
-   "evidence": "Dec 22: the NBI raided a hub in Angeles City, Pampanga, arrested six Taiwanese nationals and rescued 22 workers who say they were forced, under threat and with passports taken, to pose as FBI and US police officers using AI-superimposed faces to target Americans (Inquirer, Philstar).",
+   "evidence": "Dec 22: the NBI raided a hub in Angeles City, Pampanga, arrested six Taiwanese nationals and rescued 22 workers who say they were forced, under threat and with passports taken, to pose as FBI and US police officers using AI-superimposed faces to target Americans (Inquirer, Philstar). Dec 29: Focus Taiwan reports the hub ran a three-step script, fake FCC staff, then fake Washington DC police, then fake prosecutors, and told victims to move deposits to 'supervision' accounts; the case was referred to Angeles City prosecutors.",
    "confidence": "Medium"
   },
   {
@@ -4505,14 +4549,6 @@
    "confidence": "Medium"
   },
   {
-   "id": "k-2026-12-28-1",
-   "date": "2026-12-28",
-   "topic": "Deepfakes sell illegal services",
-   "insight": "Deepfaked professionals now sell services that are illegal in themselves, not only fake investments. A deepfaked 'lawyer' offering to wipe driving demerit points leaves victims unable to report the loss without admitting what they tried to buy.",
-   "evidence": "Dec 28: ABC News reports a deepfaked 'British solicitor', built from a real paralegal's videos, sold illegal demerit-point removal to Queensland drivers, alongside a fake TikTok account copying a real Cairns car dealer.",
-   "confidence": "Medium"
-  },
-  {
    "id": "k-2026-12-29-1",
    "date": "2026-12-29",
    "topic": "Enhancement invents evidence",
@@ -4527,6 +4563,14 @@
    "confidence": "High",
    "insight": "January 1, 2027 is a shared start date for deepfake law. Denmark, Malaysia, California and Nebraska all switch on rules that day, and they aim at different links in the chain: the copy itself, the person who shares it to commit a crime, the business that sells with it, and the platform that takes money for the ad.",
    "evidence": "Denmark's L 49 bars realistic imitations of a person's voice or appearance without consent (Managing IP); Malaysia's Cybercrimes Act section 23 carries up to seven years in prison; California SB 1111 adds digital replicas to its voice and likeness law, with the greater of $750 or actual damages, and to its false impersonation law (Recording Law, reviewed Dec 28); Nebraska LB838 makes platforms verify paid advertisers and detect unlawful impersonation (Recording Law, reviewed Dec 29)."
+  },
+  {
+   "id": "k-2026-12-31-1",
+   "date": "2026-12-31",
+   "topic": "Borrowed clergy",
+   "insight": "Scammers now borrow religious leaders' faces to raise money. The fake bishop or archbishop fronts a charity appeal or an investment, and a congregation's trust does the selling.",
+   "evidence": "Dec 22: Bishop José Ignacio Munilla of Orihuela-Alicante, Spain, reported a page using AI-manipulated images and videos of him to seek donations for a supposed children's charity (EWTN Noticias; w-munilla-ai-charity-donation-scam). Dec 16: Facebook ads in Ghana used an archbishop alongside a cloned TV3 anchor's voice to sell an investment platform (w-ghana-cloned-anchor-pastor-scam-ads).",
+   "confidence": "Medium"
   }
  ],
  "runs": [
@@ -5064,6 +5108,17 @@
    "best_count": 6,
    "new_items": 8,
    "retired_items": 3,
+   "worst_heat": 3.0,
+   "best_heat": 2.2
+  },
+  {
+   "date": "2026-12-31",
+   "updated_at": "2026-12-31T00:00:00Z",
+   "verdict": "AI fakes can now pass as Calgary's police chief, beat face checks to drain accounts, and invent a Havana crowd before US airstrikes.",
+   "worst_count": 6,
+   "best_count": 6,
+   "new_items": 2,
+   "retired_items": 0,
    "worst_heat": 3.0,
    "best_heat": 2.2
   }
