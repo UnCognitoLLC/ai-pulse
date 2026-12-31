@@ -279,6 +279,28 @@
  ],
  "archive": [
   {
+   "id": "w-jaiswal-hasina-pakistan-ai-voice",
+   "board": "worst",
+   "title": "AI voice makes India's foreign ministry spokesperson say support for Sheikh Hasina benefited Pakistan",
+   "platform": "News & research",
+   "category": "Political deepfake",
+   "date": "2026-12-31",
+   "reach": "reach not published",
+   "heat": 2,
+   "summary": "The Quint found that a video of Indian foreign ministry spokesperson Randhir Jaiswal admitting that backing Sheikh Hasina benefited Pakistan is fake, and the ministry's fact-check unit called it AI-generated on Dec 31. The real Dec 29 briefing has no such remark; Hive Moderation rated the speech 94% likely AI-generated, and Hiya's detector also flagged it.",
+   "nova_take": "A ministry briefing is where a country states its position. A cloned voice can rewrite that position over real footage within two days. Check the official transcript before you trust the clip.",
+   "source_name": "The Quint",
+   "source_url": "https://www.thequint.com/news/webqoof/randhir-jaiswal-didnt-say-indias-support-for-sheikh-hasina-benefitted-pakistan-fact-check",
+   "first_seen": "2026-12-31",
+   "loss_usd": 0,
+   "views": 0,
+   "engagements": 0,
+   "place": "New Delhi",
+   "country": "India",
+   "lat": 28.61,
+   "lon": 77.21
+  },
+  {
    "id": "w-tasnim-trump-assassination-ai-video",
    "board": "worst",
    "title": "Iran's IRGC-linked Tasnim news agency shares AI-made video threatening Trump with assassination",
@@ -5179,11 +5201,11 @@
   },
   {
    "date": "2026-12-31",
-   "updated_at": "2026-12-31T10:00:00Z",
+   "updated_at": "2026-12-31T11:00:00Z",
    "verdict": "AI fakes can now pass as Calgary's police chief, beat face checks to drain accounts, and invent a Havana crowd before US airstrikes.",
    "worst_count": 6,
    "best_count": 6,
-   "new_items": 5,
+   "new_items": 6,
    "retired_items": 0,
    "worst_heat": 3.0,
    "best_heat": 2.2
