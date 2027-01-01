@@ -279,6 +279,28 @@
  ],
  "archive": [
   {
+   "id": "b-california-ai-transparency-act-platform-labels",
+   "board": "best",
+   "title": "California now requires large platforms to detect and show AI labels hidden in audio, images and video",
+   "platform": "News & research",
+   "category": "Law & policy",
+   "date": "2027-01-01",
+   "reach": "reach not published",
+   "heat": 2,
+   "summary": "GoKawiil, citing IEEE Spectrum, reports that from January 2027 California's AI Transparency Act makes large online platforms detect industry-standard AI labels embedded in audio, images and video and show them to users. Camera and smartphone makers must offer watermarking by January 2028.",
+   "nova_take": "The label on a cloned voice clip has to reach the person who hears it. The rule works only when the maker embedded a label. A clip with no label is still unproven.",
+   "source_name": "GoKawiil",
+   "source_url": "https://gokawiil.com/article/381509",
+   "first_seen": "2027-01-01",
+   "loss_usd": 0,
+   "views": 0,
+   "engagements": 0,
+   "place": "Sacramento",
+   "country": "United States",
+   "lat": 38.58,
+   "lon": -121.49
+  },
+  {
    "platform": "News & research",
    "heat": 2,
    "first_seen": "2027-01-01",
@@ -5366,11 +5388,11 @@
   },
   {
    "date": "2027-01-01",
-   "updated_at": "2027-01-01T10:00:00Z",
+   "updated_at": "2027-01-01T11:00:00Z",
    "verdict": "AI fakes can now pass as Calgary's police chief, beat face checks to drain accounts, and put a cloned president's voice on real footage.",
    "worst_count": 6,
    "best_count": 6,
-   "new_items": 4,
+   "new_items": 5,
    "retired_items": 1,
    "worst_heat": 3.0,
    "best_heat": 2.2
