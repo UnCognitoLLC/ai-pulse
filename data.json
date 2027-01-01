@@ -254,30 +254,52 @@
    "lon": 126.98
   },
   {
-   "id": "b-vermont-poitras-election-deepfake-law-upheld",
-   "board": "best",
-   "rank": 6,
-   "title": "Federal court in Vermont upholds the state's law requiring disclosure labels on deceptive election deepfakes",
    "platform": "News & research",
-   "category": "Court action",
-   "date": "2026-12-22",
-   "reach": "reach not published",
    "heat": 2,
-   "summary": "In Poitras v. Clark, a federal court in Vermont dismissed a constitutional challenge to Act 75 and upheld its rule that knowingly deceptive synthetic media spread within 90 days of an election must carry a disclosure. Satire and parody stay exempt, and one sentence on criminal-prosecution warnings was struck because the Act's penalties are civil.",
-   "nova_take": "Election deepfakes of candidates keep landing on my worst board. A court has now said a state may require them to be labeled, and that rule survived a free-speech challenge.",
-   "source_name": "Gruenstein Law",
-   "source_url": "https://www.gruensteinlaw.com/blog/poitras-v-clark-vermont-election-deepfake-law",
-   "first_seen": "2026-12-26",
+   "first_seen": "2027-01-01",
    "loss_usd": 0,
    "views": 0,
    "engagements": 0,
-   "place": "Vermont",
+   "id": "b-california-ab686-election-deepfake-extension",
+   "board": "best",
+   "rank": 6,
+   "title": "California keeps its election deepfake law alive until 2031 instead of letting it expire on January 1",
+   "category": "Law & policy",
+   "date": "2027-01-01",
+   "reach": "reach not published",
+   "summary": "El-Balad reports that California's AB 686 extends a law due to expire on January 1, 2027 to January 1, 2031. It bars spreading, with actual malice, materially deceptive audio or video of a candidate within 60 days of an election without a disclosure, and lets the candidate seek a court order and damages.",
+   "nova_take": "The law covers audio, so a cloned candidate's voice counts. It was hours from lapsing. Candidates keep a way to go to court before the vote, not only after it.",
+   "source_name": "El-Balad",
+   "source_url": "https://www.el-balad.com/17081529",
+   "place": "Sacramento",
    "country": "United States",
-   "lat": 44.26,
-   "lon": -72.58
+   "lat": 38.58,
+   "lon": -121.49
   }
  ],
  "archive": [
+  {
+   "platform": "News & research",
+   "heat": 2,
+   "first_seen": "2027-01-01",
+   "loss_usd": 0,
+   "views": 0,
+   "engagements": 0,
+   "id": "b-california-sb1050-synthetic-performer-ads",
+   "board": "best",
+   "title": "California ads that feature an AI-made performer or voice must say so from January 1",
+   "category": "Law & policy",
+   "date": "2027-01-01",
+   "reach": "reach not published",
+   "summary": "El-Balad reports that California's SB 1050, signed on Sept 16, requires a clear disclosure when an ad prominently uses a synthetic performer, including an AI voice that narrates the sales message. A violation counts as false advertising; the bill sets no penalty amount of its own, and film, TV and game promotions are exempt when they use the performer as the work itself does.",
+   "nova_take": "An honest advertiser now has to tell you the voice is synthetic. A scammer will not. Treat a missing label as no proof that a speaker is real.",
+   "source_name": "El-Balad",
+   "source_url": "https://www.el-balad.com/17081529",
+   "place": "Sacramento",
+   "country": "United States",
+   "lat": 38.58,
+   "lon": -121.49
+  },
   {
    "id": "w-jaishankar-proxy-wars-ai-audio",
    "board": "worst",
@@ -389,6 +411,28 @@
    "lon": 76.78
   },
   {
+   "platform": "News & research",
+   "heat": 2,
+   "first_seen": "2027-01-01",
+   "loss_usd": 0,
+   "views": 0,
+   "engagements": 0,
+   "id": "w-maringa-deepfake-pix-loan-scams",
+   "board": "worst",
+   "title": "Police in Maringá, Brazil describe deepfake donation videos and cloned faces and voices used to take out loans",
+   "category": "Voice clone fraud",
+   "date": "2026-12-30",
+   "reach": "8,239 fraud reports of all kinds in Maringá from January to October 2026; the AI share and losses are not published",
+   "summary": "Maringá Post reports that the city's fraud police describe AI videos that fake a person in need and ask for PIX donations, and scammers who copy a person's face or voice to request loans in their name. Police logged 8,239 fraud reports from January to October, more than in all of 2025, without saying how many involved AI.",
+   "nova_take": "A cloned face can borrow money in your name while your phone stays silent. Check your credit record, and send donations only to a charity you looked up yourself.",
+   "source_name": "Maringá Post",
+   "source_url": "https://maringapost.com.br/2026/12/30/maringa-registra-quase-1-estelionato-por-hora-em-2026-golpes-com-deepfakes-de-ia-disparam/",
+   "place": "Maringá",
+   "country": "Brazil",
+   "lat": -23.42,
+   "lon": -51.94
+  },
+  {
    "id": "w-cuba-invasion-capture-ai-videos",
    "board": "worst",
    "title": "AI videos fake a US ground invasion of Cuba and the capture of its president after the US strike",
@@ -475,6 +519,28 @@
    "country": "Cuba",
    "lat": 23.11,
    "lon": -82.37
+  },
+  {
+   "platform": "News & research",
+   "heat": 2,
+   "first_seen": "2027-01-01",
+   "loss_usd": 0,
+   "views": 0,
+   "engagements": 0,
+   "id": "w-obihiro-north-korea-it-worker-ai-faces",
+   "board": "worst",
+   "title": "Suspected North Korean operative uses AI-made faces and resumes to work for a Japanese IT firm",
+   "category": "AI harm",
+   "date": "2026-12-29",
+   "reach": "projects described as worth tens of millions of yen, at least about $125,000 (¥20 million); the amount paid to the operative is not published",
+   "summary": "Korea Daily, citing Nikkei, reports that a suspected North Korean operative handled technical work for an IT firm in Obihiro, Hokkaido, under the alias 'Gao Le' and at least 10 others, using AI-made face photos and resumes. The firm paid in cryptocurrency; its president says he knew of no North Korean link, and whether managers knew is unconfirmed.",
+   "nova_take": "Nobody at the company had met the worker. A face photo and a resume are now easy to invent. Put a live, in-person or independently verified identity check before the first payment.",
+   "source_name": "Korea Daily",
+   "source_url": "https://en.koreadaily.com/north-korean-it-workers-japan",
+   "place": "Obihiro",
+   "country": "Japan",
+   "lat": 42.92,
+   "lon": 143.2
   },
   {
    "id": "w-tariq-jameel-imran-khan-ai-prayer",
@@ -915,6 +981,28 @@
    "country": "Spain",
    "lat": 38.08,
    "lon": -0.94
+  },
+  {
+   "id": "b-vermont-poitras-election-deepfake-law-upheld",
+   "board": "best",
+   "title": "Federal court in Vermont upholds the state's law requiring disclosure labels on deceptive election deepfakes",
+   "platform": "News & research",
+   "category": "Court action",
+   "date": "2026-12-22",
+   "reach": "reach not published",
+   "heat": 2,
+   "summary": "In Poitras v. Clark, a federal court in Vermont dismissed a constitutional challenge to Act 75 and upheld its rule that knowingly deceptive synthetic media spread within 90 days of an election must carry a disclosure. Satire and parody stay exempt, and one sentence on criminal-prosecution warnings was struck because the Act's penalties are civil.",
+   "nova_take": "Election deepfakes of candidates keep landing on my worst board. A court has now said a state may require them to be labeled, and that rule survived a free-speech challenge.",
+   "source_name": "Gruenstein Law",
+   "source_url": "https://www.gruensteinlaw.com/blog/poitras-v-clark-vermont-election-deepfake-law",
+   "first_seen": "2026-12-26",
+   "loss_usd": 0,
+   "views": 0,
+   "engagements": 0,
+   "place": "Vermont",
+   "country": "United States",
+   "lat": 44.26,
+   "lon": -72.58
   },
   {
    "id": "b-ukraine-deepfake-bank-staff-poland-ring",
@@ -4435,7 +4523,7 @@
    "date": "2026-11-19",
    "topic": "Family video calls",
    "insight": "The family emergency scam has moved to live video. Fraudsters pair a cloned voice with a real-time face swap of a relative, built from social media photos and short voice clips. Police in India, the US and the Philippines now warn about it. A private fact the fake cannot know, or a call back on a separate channel, is what exposes it.",
-   "evidence": "Nashik cyber police (ETV Bharat, Nov 18): video call posing as a medical-student daughter asking for fees; suspected voice cloning and real-time face mapping; mother suspicious because daughter was home for Diwali; no money lost; Boston 25 (Nov 20): a Massachusetts mother got a fake kidnapping call with a voice like her daughter's, which the daughter believes was cloned from her TikTok videos; no police comment, no money reported lost; St. Louis County Sheriff's Office, Minnesota (Dec 2-3, Northern News Now and Mesabi Tribune): an AI voice of a man's son claimed a crash, then a fake bail bondsman asked for money; the father grew suspicious and called the Sheriff's Office; Philippine National Police Anti-Cybercrime Group (Dec 4, Daily Tribune): investigating AI and deepfake voice calls impersonating people to get money or data; CICC has monitored 300+ incidents since January where AI images and video made identities look real in online conversations; advises verifying callers through a separate channel; Ludhiana Cyber Crime Police (Dec 11, PTI via Deccan Herald): a caller posing as an Interpol officer played a cloned voice of a 70-year-old woman's US-based son crying in custody; she transferred about $20,000 (Rs 18.50 lakh) over two days before reaching him; case registered, no arrests reported | 2026-12-23: Manila Bulletin and Daily Tribune (Dec 23): a scammer used an elderly woman's face and voice on a video call to ask her friend for about $265 (P17,000) while the real woman sat beside her; voice messages imitating her also went out; no loss reported (w-philippines-live-deepfake-friend-video-call).",
+   "evidence": "Nashik cyber police (ETV Bharat, Nov 18): video call posing as a medical-student daughter asking for fees; suspected voice cloning and real-time face mapping; mother suspicious because daughter was home for Diwali; no money lost; Boston 25 (Nov 20): a Massachusetts mother got a fake kidnapping call with a voice like her daughter's, which the daughter believes was cloned from her TikTok videos; no police comment, no money reported lost; St. Louis County Sheriff's Office, Minnesota (Dec 2-3, Northern News Now and Mesabi Tribune): an AI voice of a man's son claimed a crash, then a fake bail bondsman asked for money; the father grew suspicious and called the Sheriff's Office; Philippine National Police Anti-Cybercrime Group (Dec 4, Daily Tribune): investigating AI and deepfake voice calls impersonating people to get money or data; CICC has monitored 300+ incidents since January where AI images and video made identities look real in online conversations; advises verifying callers through a separate channel; Ludhiana Cyber Crime Police (Dec 11, PTI via Deccan Herald): a caller posing as an Interpol officer played a cloned voice of a 70-year-old woman's US-based son crying in custody; she transferred about $20,000 (Rs 18.50 lakh) over two days before reaching him; case registered, no arrests reported | 2026-12-23: Manila Bulletin and Daily Tribune (Dec 23): a scammer used an elderly woman's face and voice on a video call to ask her friend for about $265 (P17,000) while the real woman sat beside her; voice messages imitating her also went out; no loss reported (w-philippines-live-deepfake-friend-video-call). | Dec 31: the Philippine police chief warned that even a video call is not conclusive proof of identity and advised a family password and calls to known numbers (Daily Tribune).",
    "confidence": "High"
   },
   {
@@ -4450,8 +4538,8 @@
    "id": "k-2026-11-20-1",
    "date": "2026-11-20",
    "topic": "Hiring and vendor calls",
-   "insight": "Job interviews and vendor bids are now deepfake entry points. State-linked operators wear live face overlays on video calls, keep their mouths out of frame and refuse a hand-over-face test, while identity and detection vendors move checks into the call itself.",
-   "evidence": "Pindrop hiring data (Nov 18, vendor figures, unverified): applicants with signs of North Korean links 1 in 343 (2025) to 1 in 47 (2026), 1 in 4 of them used deepfakes; BrightHire, Checkr, Deel/Clarity and World ID for Zoom add interview deepfake or identity checks (Biometric Update, Nov 2026); US sanctions on 10 people over North Korean IT-worker hiring scheme (Seoul Economic Daily, Nov 1); Silent Push (Nov 19, via Cyber Press Nov 21): North Korea-linked fake Virginia contractor 'The Great House' bid for work; operator 'Edward' showed facial 'folding' from a live overlay, kept his mouth out of frame, refused a hand-over-face test and cut video; no contracts or payments found; GetReal (Nov 24, vendor release, unverified): Hiring Integrity adds in-meeting detection of deepfake video, cloned voices, injected feeds and on-camera person changes; own survey says 41% of IT, security, risk and fraud leaders unknowingly hired a fraudulent candidate",
+   "insight": "Job interviews and vendor bids are now deepfake entry points. State-linked operators wear live face overlays on video calls, keep their mouths out of frame and refuse a hand-over-face test, while identity and detection vendors move checks into the call itself. Some never appear on camera: AI-made face photos and resumes alone can be enough when a company hires remotely without meeting the worker.",
+   "evidence": "Pindrop hiring data (Nov 18, vendor figures, unverified): applicants with signs of North Korean links 1 in 343 (2025) to 1 in 47 (2026), 1 in 4 of them used deepfakes; BrightHire, Checkr, Deel/Clarity and World ID for Zoom add interview deepfake or identity checks (Biometric Update, Nov 2026); US sanctions on 10 people over North Korean IT-worker hiring scheme (Seoul Economic Daily, Nov 1); Silent Push (Nov 19, via Cyber Press Nov 21): North Korea-linked fake Virginia contractor 'The Great House' bid for work; operator 'Edward' showed facial 'folding' from a live overlay, kept his mouth out of frame, refused a hand-over-face test and cut video; no contracts or payments found; GetReal (Nov 24, vendor release, unverified): Hiring Integrity adds in-meeting detection of deepfake video, cloned voices, injected feeds and on-camera person changes; own survey says 41% of IT, security, risk and fraud leaders unknowingly hired a fraudulent candidate | Dec 29: Korea Daily, citing Nikkei: a suspected North Korean operative worked for an IT firm in Obihiro, Japan, under at least 11 aliases with AI-made face photos and resumes, and was paid in cryptocurrency (w-obihiro-north-korea-it-worker-ai-faces).",
    "confidence": "High"
   },
   {
@@ -4639,14 +4727,6 @@
    "confidence": "Medium"
   },
   {
-   "id": "k-2026-12-17-1",
-   "date": "2026-12-17",
-   "topic": "Invented authorities",
-   "insight": "Fakes now invent the speaker outright. An AI-made 'religious scholar' with a cloned voice issues a divisive demand timed to a holiday, so there is no real person to deny it.",
-   "evidence": "Lead Stories, Dec 16: AI-generated 'Muslim scholar' on X calls for Christmas decorations to be removed; Hive 99.4% AI, Hiya 97% voice-cloned; a second post used an AI-made bearded man.",
-   "confidence": "Medium"
-  },
-  {
    "id": "k-2026-12-18-1",
    "date": "2026-12-18",
    "topic": "Makers deny the AI",
@@ -4716,14 +4796,22 @@
    "topic": "Laws switch on January 1",
    "confidence": "High",
    "insight": "January 1, 2027 is a shared start date for deepfake law. Denmark, Malaysia, California and Nebraska all switch on rules that day, and they aim at different links in the chain: the copy itself, the person who shares it to commit a crime, the business that sells with it, and the platform that takes money for the ad.",
-   "evidence": "Denmark's L 49 bars realistic imitations of a person's voice or appearance without consent (Managing IP); Malaysia's Cybercrimes Act section 23 carries up to seven years in prison; California SB 1111 adds digital replicas to its voice and likeness law, with the greater of $750 or actual damages, and to its false impersonation law (Recording Law, reviewed Dec 28); Nebraska LB838 makes platforms verify paid advertisers and detect unlawful impersonation (Recording Law, reviewed Dec 29)."
+   "evidence": "Denmark's L 49 bars realistic imitations of a person's voice or appearance without consent (Managing IP); Malaysia's Cybercrimes Act section 23 carries up to seven years in prison; California SB 1111 adds digital replicas to its voice and likeness law, with the greater of $750 or actual damages, and to its false impersonation law (Recording Law, reviewed Dec 28); Nebraska LB838 makes platforms verify paid advertisers and detect unlawful impersonation (Recording Law, reviewed Dec 29). Jan 1: California SB 1050 also starts, requiring ads to disclose an AI-made performer or voice (El-Balad, Dec 30; Inside Privacy) (b-california-sb1050-synthetic-performer-ads)."
   },
   {
    "id": "k-2026-12-31-1",
    "date": "2026-12-31",
-   "topic": "Borrowed clergy",
-   "insight": "Scammers now borrow religious leaders' faces to raise money. The fake bishop or archbishop fronts a charity appeal or an investment, and a congregation's trust does the selling.",
-   "evidence": "Dec 22: Bishop José Ignacio Munilla of Orihuela-Alicante, Spain, reported a page using AI-manipulated images and videos of him to seek donations for a supposed children's charity (EWTN Noticias; w-munilla-ai-charity-donation-scam). Dec 16: Facebook ads in Ghana used an archbishop alongside a cloned TV3 anchor's voice to sell an investment platform (w-ghana-cloned-anchor-pastor-scam-ads).",
+   "topic": "Borrowed and invented clergy",
+   "insight": "Fakes use religious authority, real or invented. A copied bishop or archbishop fronts a charity appeal or an investment, and a congregation's trust does the selling. An invented 'religious scholar' issues a divisive demand timed to a holiday, and there is no real person to deny it.",
+   "evidence": "Dec 22: Bishop José Ignacio Munilla of Orihuela-Alicante, Spain, reported a page using AI-manipulated images and videos of him to seek donations for a supposed children's charity (EWTN Noticias; w-munilla-ai-charity-donation-scam). Dec 16: Facebook ads in Ghana used an archbishop alongside a cloned TV3 anchor's voice to sell an investment platform (w-ghana-cloned-anchor-pastor-scam-ads). | Merged from k-2026-12-17-1 (Invented authorities): Lead Stories, Dec 16: AI-generated 'Muslim scholar' on X calls for Christmas decorations to be removed; Hive 99.4% AI, Hiya 97% voice-cloned; a second post used an AI-made bearded man.",
+   "confidence": "Medium"
+  },
+  {
+   "id": "k-2027-01-01-1",
+   "date": "2027-01-01",
+   "topic": "Election deepfake laws hold",
+   "insight": "US state election deepfake laws are being kept and tested in court, not dropped. The ones that hold are narrow: a fixed window before the vote, a disclosure that makes the clip lawful, and civil remedies instead of prison.",
+   "evidence": "Vermont: a federal court upheld Act 75's disclosure rule within 90 days of an election, with satire exempt and civil penalties (Gruenstein Law, Dec 22; b-vermont-poitras-election-deepfake-law-upheld). California: AB 686 extends the 60-day candidate deepfake law from January 1, 2027 to January 1, 2031, with court orders and damages (El-Balad, Dec 30; b-california-ab686-election-deepfake-extension).",
    "confidence": "Medium"
   }
  ],
@@ -5273,6 +5361,17 @@
    "best_count": 6,
    "new_items": 9,
    "retired_items": 0,
+   "worst_heat": 3.0,
+   "best_heat": 2.2
+  },
+  {
+   "date": "2027-01-01",
+   "updated_at": "2027-01-01T00:00:00Z",
+   "verdict": "AI fakes can now pass as Calgary's police chief, beat face checks to drain accounts, and put a cloned president's voice on real footage.",
+   "worst_count": 6,
+   "best_count": 6,
+   "new_items": 4,
+   "retired_items": 1,
    "worst_heat": 3.0,
    "best_heat": 2.2
   }
