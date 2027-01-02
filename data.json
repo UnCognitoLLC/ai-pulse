@@ -279,6 +279,28 @@
  ],
  "archive": [
   {
+   "id": "w-hyderabad-cardiologist-health-app-deepfake",
+   "board": "worst",
+   "title": "Deepfake videos copy a Hyderabad heart doctor's face and voice to sell a health app",
+   "platform": "Facebook",
+   "category": "Scam ad deepfake",
+   "date": "2027-01-02",
+   "reach": "reach not published",
+   "heat": 1,
+   "summary": "A senior cardiologist told Cyberabad cybercrime police that videos on Facebook and Instagram used AI to replicate his face and voice and endorse a health monitoring app without his consent. Police registered a case. No losses were reported.",
+   "nova_take": "A doctor's face is a shortcut to trust. Check any health endorsement with the doctor's own clinic before you download or pay.",
+   "source_name": "Medical Dialogues",
+   "source_url": "https://medicaldialogues.in/news/health/doctors/deepfake-videos-promoting-health-app-hyderabad-cardiologist-files-cybercrime-complaint-186515",
+   "first_seen": "2027-01-02",
+   "loss_usd": 0,
+   "views": 0,
+   "engagements": 0,
+   "place": "Hyderabad",
+   "country": "India",
+   "lat": 17.39,
+   "lon": 78.49
+  },
+  {
    "id": "w-hyderabad-owaisi-deepfake-police-case",
    "board": "worst",
    "title": "Hyderabad police open a case over a viral AI video that uses MP Asaduddin Owaisi's face and voice",
@@ -5556,11 +5578,11 @@
   },
   {
    "date": "2027-01-02",
-   "updated_at": "2027-01-02T12:00:00Z",
+   "updated_at": "2027-01-02T13:00:00Z",
    "verdict": "A familiar face on a video call can now be a stolen recording, and AI fakes can beat face checks to drain bank accounts.",
    "worst_count": 6,
    "best_count": 6,
-   "new_items": 6,
+   "new_items": 7,
    "retired_items": 3,
    "worst_heat": 3.0,
    "best_heat": 2.2
