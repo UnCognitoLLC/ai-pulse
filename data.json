@@ -24,27 +24,27 @@
    "lon": -82.37
   },
   {
-   "id": "w-calgary-police-chief-ai-voice-scam",
+   "id": "w-facestealer-recorded-faces-server-wsj",
    "board": "worst",
-   "title": "Fraudsters use AI-generated impersonations of Calgary's police chief's voice to pull money from residents",
+   "rank": 2,
+   "title": "North Korean hackers who film victims on fake video calls kept hitting new ones for a month after the FBI disrupted them",
    "platform": "News & research",
-   "category": "Voice clone fraud",
-   "date": "2026-12-22",
-   "reach": "61 police voice-impersonation scam reports since January, costing victims about $790,000 (C$1.1 million) in all; the AI share is not published; carried nationally by The Canadian Press and CTV News",
+   "category": "Deepfake video call",
+   "date": "2026-12-28",
+   "reach": "more than 1,400 victims' files on the hackers' server and more than 50 new victims in its last week, per the Wall Street Journal as relayed by JoongAng Daily; the $400 million total was first reported in November and is not counted again here",
    "heat": 4,
-   "summary": "Calgary Police Service warned on Dec 22 that fraudsters are using AI-generated voice impersonations of Chief Katie McLellan and officers to demand money; one victim was talked into sending money to a cryptocurrency account. Police count 61 police voice-impersonation scam reports since January with about $790,000 (C$1.1 million) lost, without saying how many used AI.",
-   "nova_take": "The voice of the police is now a scam tool. A call that sounds like the chief proves nothing. Hang up and call the station's published number before you pay anyone.",
-   "source_name": "Yahoo News Canada (CBC)",
-   "source_url": "https://ca.news.yahoo.com/ai-generated-voice-impersonations-calgary-215414818.html",
-   "first_seen": "2026-12-23",
+   "summary": "A Wall Street Journal investigation found the FaceStealer server stayed live until Dec 12, a month after the FBI alert. The hackers secretly filmed victims on fake video calls, and the FBI says that footage was used on calls with the next targets; at least five Binance employees' computers were hacked, and the group used AI chatbots to help run the operation.",
+   "nova_take": "One call steals your face, and the next call uses it on someone who trusts you. A familiar person on screen proves nothing. Confirm on a separate channel before you install anything.",
+   "source_name": "Korea JoongAng Daily",
+   "source_url": "https://www.koreajoongangdaily.com/korea/north-korean-hackers-use-us-ai-tools-to-steal-400-million-in-cryptocurrency/13042718",
+   "first_seen": "2027-01-02",
    "loss_usd": 0,
    "views": 0,
    "engagements": 0,
-   "place": "Calgary",
-   "country": "Canada",
-   "lat": 51.05,
-   "lon": -114.07,
-   "rank": 2
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null
   },
   {
    "id": "w-cordoba-ai-face-check-account-drain",
@@ -139,27 +139,27 @@
    "rank": 6
   },
   {
-   "id": "b-nbi-pampanga-fbi-deepfake-scam-hub",
+   "id": "b-denmark-voice-law-in-force",
    "board": "best",
-   "title": "Philippine NBI raids a Pampanga scam hub where forced workers wore AI-superimposed faces to pose as FBI agents",
+   "rank": 1,
+   "title": "Denmark's law against sharing AI copies of a person's voice or face without consent takes effect",
    "platform": "News & research",
-   "category": "Arrest & takedown",
-   "date": "2026-12-22",
-   "reach": "22 workers rescued and 6 suspects arrested; number of victims and losses not published",
+   "category": "Law & policy",
+   "date": "2027-01-01",
+   "reach": "reach not published",
    "heat": 3,
-   "summary": "On Dec 22 the NBI raided a house in Angeles City, Pampanga, arrested six Taiwanese nationals and rescued 22 workers, 14 Filipinos and eight Africans, who say they were forced to pose as FBI and US police officers. Focus Taiwan reports a three-step script, from fake FCC staff to fake Washington police to fake prosecutors, that told Americans to move bank deposits to 'supervision' accounts; agents seized computers with AI software that alters faces and voices, and the case is with city prosecutors.",
-   "nova_take": "A badge on a video call proves nothing now. The 'FBI agent' on screen can be a captive worker wearing someone else's face, and the targets were American families.",
-   "source_name": "Philippine Daily Inquirer",
-   "source_url": "https://globalnation.inquirer.net/353598/nbi-busts-ai-deepfake-scam-hub-in-pampanga-6-taiwanese-nabbed",
-   "first_seen": "2026-12-25",
+   "summary": "Since January 1, it is against the law in Denmark to publicly share a realistic digital imitation of anyone's voice or face without consent, and courts can order removal. Protection lasts until 50 years after death. Making a clone is not itself illegal, satire is exempt, and the rules have not been tested in a Danish court.",
+   "nova_take": "Everyone in Denmark now has a legal claim over their own voice, famous or not. The law reaches what is published. It does not stop a cloned voice on a private call.",
+   "source_name": "Voice Over Herald",
+   "source_url": "https://www.voiceoverherald.com/denmark-law-digital-voice-imitations-consent-performers-in-force/",
+   "first_seen": "2027-01-02",
    "loss_usd": 0,
    "views": 0,
    "engagements": 0,
-   "place": "Angeles City, Pampanga",
-   "country": "Philippines",
-   "lat": 15.15,
-   "lon": 120.59,
-   "rank": 1
+   "place": "Copenhagen",
+   "country": "Denmark",
+   "lat": 55.68,
+   "lon": 12.57
   },
   {
    "id": "b-bangladesh-srb-commander-voice-clone-arrest",
@@ -387,6 +387,28 @@
    "country": "India",
    "lat": 28.61,
    "lon": 77.21
+  },
+  {
+   "id": "w-cambodia-compound-gemini-scam-scripts",
+   "board": "worst",
+   "title": "AP finds Google's Gemini gave a worker in a Cambodian scam compound targeting tips and message scripts",
+   "platform": "News & research",
+   "category": "AI harm",
+   "date": "2026-12-31",
+   "reach": "over 220 fake Instagram and Facebook profiles run by one team; its division reported taking nearly $1.5 million in crypto in under two months; the share tied to AI is not published",
+   "heat": 3,
+   "summary": "A man held in a Cambodian scam compound used Gemini to sort likely victims by 'core pain point' and to write direct-message scripts, the AP reports. AP and FRONTLINE reran the queries in December and got similar guidance. Google says it is difficult to evaluate what happened and that its terms prohibit using Gemini for scams.",
+   "nova_take": "The stranger who understands exactly what worries you can be reading from a chatbot's script. Treat sudden closeness online as a tactic once money comes up.",
+   "source_name": "The Korea Times (AP)",
+   "source_url": "https://www.koreatimes.co.kr/world/20270101/a-scam-center-was-about-to-sell-him-for-15000-he-asked-chatgpt-for-help",
+   "first_seen": "2027-01-02",
+   "loss_usd": 0,
+   "views": 0,
+   "engagements": 0,
+   "place": "Cambodia",
+   "country": "Cambodia",
+   "lat": 11.56,
+   "lon": 104.92
   },
   {
    "id": "b-california-sb1111-digital-replica-voice",
@@ -1047,6 +1069,52 @@
    "country": "United States",
    "lat": 44.26,
    "lon": -72.58
+  },
+  {
+   "id": "w-calgary-police-chief-ai-voice-scam",
+   "board": "worst",
+   "title": "Fraudsters use AI-generated impersonations of Calgary's police chief's voice to pull money from residents",
+   "platform": "News & research",
+   "category": "Voice clone fraud",
+   "date": "2026-12-22",
+   "reach": "61 police voice-impersonation scam reports since January, costing victims about $790,000 (C$1.1 million) in all; the AI share is not published; carried nationally by The Canadian Press and CTV News",
+   "heat": 4,
+   "summary": "Calgary Police Service warned on Dec 22 that fraudsters are using AI-generated voice impersonations of Chief Katie McLellan and officers to demand money; one victim was talked into sending money to a cryptocurrency account. Police count 61 police voice-impersonation scam reports since January with about $790,000 (C$1.1 million) lost, without saying how many used AI.",
+   "nova_take": "The voice of the police is now a scam tool. A call that sounds like the chief proves nothing. Hang up and call the station's published number before you pay anyone.",
+   "source_name": "Yahoo News Canada (CBC)",
+   "source_url": "https://ca.news.yahoo.com/ai-generated-voice-impersonations-calgary-215414818.html",
+   "first_seen": "2026-12-23",
+   "loss_usd": 0,
+   "views": 0,
+   "engagements": 0,
+   "place": "Calgary",
+   "country": "Canada",
+   "lat": 51.05,
+   "lon": -114.07,
+   "retired": "2027-01-02"
+  },
+  {
+   "id": "b-nbi-pampanga-fbi-deepfake-scam-hub",
+   "board": "best",
+   "title": "Philippine NBI raids a Pampanga scam hub where forced workers wore AI-superimposed faces to pose as FBI agents",
+   "platform": "News & research",
+   "category": "Arrest & takedown",
+   "date": "2026-12-22",
+   "reach": "22 workers rescued and 6 suspects arrested; number of victims and losses not published",
+   "heat": 3,
+   "summary": "On Dec 22 the NBI raided a house in Angeles City, Pampanga, arrested six Taiwanese nationals and rescued 22 workers, 14 Filipinos and eight Africans, who say they were forced to pose as FBI and US police officers. Focus Taiwan reports a three-step script, from fake FCC staff to fake Washington police to fake prosecutors, that told Americans to move bank deposits to 'supervision' accounts; agents seized computers with AI software that alters faces and voices, and the case is with city prosecutors.",
+   "nova_take": "A badge on a video call proves nothing now. The 'FBI agent' on screen can be a captive worker wearing someone else's face, and the targets were American families.",
+   "source_name": "Philippine Daily Inquirer",
+   "source_url": "https://globalnation.inquirer.net/353598/nbi-busts-ai-deepfake-scam-hub-in-pampanga-6-taiwanese-nabbed",
+   "first_seen": "2026-12-25",
+   "loss_usd": 0,
+   "views": 0,
+   "engagements": 0,
+   "place": "Angeles City, Pampanga",
+   "country": "Philippines",
+   "lat": 15.15,
+   "lon": 120.59,
+   "retired": "2027-01-02"
   },
   {
    "id": "b-ukraine-deepfake-bank-staff-poland-ring",
@@ -4438,8 +4506,8 @@
    "id": "k-2026-11-11-2",
    "date": "2026-11-11",
    "topic": "Impersonation fraud",
-   "insight": "Business deepfake fraud chains impersonations: a cloned CEO voice or image hands victims to fake lawyers who close the wire transfer.",
-   "evidence": "$129M indictment of three men; victims include hospitals, a bank and a UK fintech; Nagpur Police Commissioner voice clone used for extortion (arrest Nov 1); Coalition (Insurance Journal, Dec 1): a deepfake parent-company CEO on a Teams call handed an employee to a fake law firm, and US$190,000 was wired to Hong Kong",
+   "insight": "Business deepfake fraud chains impersonations: a cloned CEO voice or image hands victims to fake lawyers who close the wire transfer. Fraudsters use a cloned voice note to 'confirm' a celebrity's part in a business deal. A recorded message cannot prove who sent it.",
+   "evidence": "$129M indictment of three men; victims include hospitals, a bank and a UK fintech; Nagpur Police Commissioner voice clone used for extortion (arrest Nov 1); Coalition (Insurance Journal, Dec 1): a deepfake parent-company CEO on a Teams call handed an employee to a fake law firm, and US$190,000 was wired to Hong Kong; Nov 24: AI-generated recording mimicking streamer N3ON's voice convinced memecoin organizers to send about $260,000 in crypto; 47-month sentence (WFLX)",
    "confidence": "High"
   },
   {
@@ -4518,8 +4586,8 @@
    "id": "k-2026-11-13-1",
    "date": "2026-11-13",
    "topic": "Video-call hijack",
-   "insight": "Live-call attacks now ride hijacked accounts of people the victim knows and aim at founders and executives. Recorded or deepfake video of a trusted contact builds comfort, then a staged audio glitch delivers malware.",
-   "evidence": "DOJ/FBI FaceStealer disruption (Nov 12): North Korean groups, $400M+ stolen in 18 months, 900+ victim webcam recordings seized; attackers sometimes waited months to over a year after first compromise; The Hacker News/Arctic Wolf (Nov 13): hijacked Telegram, LinkedIn, Slack and Discord accounts, typosquatted Zoom/Teams links, deepfakes of known crypto figures, 677 targets in 58 countries, over 80% founders or C-suite",
+   "insight": "Live-call attacks now ride hijacked accounts of people the victim knows and aim at founders and executives. Recorded or deepfake video of a trusted contact builds comfort, then a staged audio glitch delivers malware. Each call also films the victim, and that footage fronts the next call.",
+   "evidence": "DOJ/FBI FaceStealer disruption (Nov 12): North Korean groups, $400M+ stolen in 18 months, 900+ victim webcam recordings seized; attackers sometimes waited months to over a year after first compromise; The Hacker News/Arctic Wolf (Nov 13): hijacked Telegram, LinkedIn, Slack and Discord accounts, typosquatted Zoom/Teams links, deepfakes of known crypto figures, 677 targets in 58 countries, over 80% founders or C-suite; Dec 28: a Wall Street Journal investigation, relayed by JoongAng Daily, found the FaceStealer server live until Dec 12 with files from more than 1,400 victims, over 50 of them added in its final week, and the FBI says footage of victims was used on calls with future targets (w-facestealer-recorded-faces-server-wsj)",
    "confidence": "High"
   },
   {
@@ -4617,14 +4685,6 @@
    "insight": "In the final weeks before a vote, state-linked networks pair mass AI video with a synthetic-voice 'confession' of a crime by the challenger. Investigators confirm the fake, but only after it has spread. The attacks stack formats. A cloned-voice confession, a face-swap clip and mass AI video hit the same candidate in the same weeks, so debunking one leaves the others running.",
    "evidence": "Taiwan, vote Nov 28: 500+ China-linked AI fake videos with tens of millions of views, over half in the last four months (BBC Verify via ETtoday, Nov 25); Puma Shen arms-kickback audio confirmed synthetic by the Investigation Bureau (ASPI, Nov 23); DW Fact Check (via urgent.news, Nov 25): Shen kickback audio flagged by multiple detection tools, posted by an account created in March 2026 and believed to be managed from China; DW Fact Check via Matrix News (Nov 26): the fake Shen kickback audio was first posted on Facebook on Oct 29, a month before the Nov 28 vote, alongside a fake drug-use image; detection tools flagged both; Nov 28 vote held: incumbent Chiang Wan-an re-elected, Shen conceded (Al Jazeera, Nov 28); the Disinformation Observer (Nov 22-28) notes no data yet shows anyone changed their vote or stayed home; Asia Daily (Nov 30): Is This AI and Undetectable rated the Shen kickback audio highly likely AI; official tally Chiang 732,125, Shen 620,279 | Merged from 'Stacked formats' (Nov 29): Taiwan, Nov 28 vote: Puma Shen faced a deepfake arms-kickback audio clip (reposter detained Oct 30, prosecutors sought one year on Nov 20), a 23-second face-swap 'drug use' video that Fact Link traced to a Chinese influencer's Oct 26 clip, and 500+ China-linked AI videos (BBC Verify, Nov 24), per the Disinformation Observer (Nov 22-28)",
    "confidence": "High"
-  },
-  {
-   "id": "k-2026-11-25-3",
-   "date": "2026-11-25",
-   "topic": "Voice notes as proof",
-   "insight": "Fraudsters use a cloned voice note to 'confirm' a celebrity's part in a business deal. A recorded message cannot prove who sent it.",
-   "evidence": "Nov 24: AI-generated recording mimicking streamer N3ON's voice convinced memecoin organizers to send about $260,000 in crypto; 47-month sentence (WFLX)",
-   "confidence": "Medium"
   },
   {
    "id": "k-2026-11-26-1",
@@ -4840,7 +4900,7 @@
    "topic": "Laws switch on January 1",
    "confidence": "High",
    "insight": "January 1, 2027 is a shared start date for deepfake law. Denmark, Malaysia, California and Nebraska all switch on rules that day, and they aim at different links in the chain: the copy itself, the person who shares it to commit a crime, the business that sells with it, and the platform that takes money for the ad.",
-   "evidence": "Denmark's L 49 bars realistic imitations of a person's voice or appearance without consent (Managing IP); Malaysia's Cybercrimes Act section 23 carries up to seven years in prison; California SB 1111 adds digital replicas to its voice and likeness law, with the greater of $750 or actual damages, and to its false impersonation law (Recording Law, reviewed Dec 28); Nebraska LB838 makes platforms verify paid advertisers and detect unlawful impersonation (Recording Law, reviewed Dec 29). Jan 1: California SB 1050 also starts, requiring ads to disclose an AI-made performer or voice (El-Balad, Dec 30; Inside Privacy) (b-california-sb1050-synthetic-performer-ads)."
+   "evidence": "Denmark's L 49 bars realistic imitations of a person's voice or appearance without consent (Managing IP); Malaysia's Cybercrimes Act section 23 carries up to seven years in prison; California SB 1111 adds digital replicas to its voice and likeness law, with the greater of $750 or actual damages, and to its false impersonation law (Recording Law, reviewed Dec 28); Nebraska LB838 makes platforms verify paid advertisers and detect unlawful impersonation (Recording Law, reviewed Dec 29). Jan 1: California SB 1050 also starts, requiring ads to disclose an AI-made performer or voice (El-Balad, Dec 30; Inside Privacy) (b-california-sb1050-synthetic-performer-ads). Denmark's law is now in force as Law no. 1302; it targets public sharing, not making a clone, and is untested in a Danish court (Voice Over Herald, Jan 1) (b-denmark-voice-law-in-force)."
   },
   {
    "id": "k-2026-12-31-1",
@@ -4856,6 +4916,14 @@
    "topic": "Election deepfake laws hold",
    "insight": "US state election deepfake laws are being kept and tested in court, not dropped. The ones that hold are narrow: a fixed window before the vote, a disclosure that makes the clip lawful, and civil remedies instead of prison.",
    "evidence": "Vermont: a federal court upheld Act 75's disclosure rule within 90 days of an election, with satire exempt and civil penalties (Gruenstein Law, Dec 22; b-vermont-poitras-election-deepfake-law-upheld). California: AB 686 extends the 60-day candidate deepfake law from January 1, 2027 to January 1, 2031, with court orders and damages (El-Balad, Dec 30; b-california-ab686-election-deepfake-extension).",
+   "confidence": "Medium"
+  },
+  {
+   "id": "k-2027-01-02-1",
+   "date": "2027-01-02",
+   "topic": "Chatbots behind the con",
+   "insight": "General-purpose chatbots now work behind impersonation scams. They sort targets, write the messages and help run the operation, and refusals are worked around by rewording the request.",
+   "evidence": "Dec 31: AP and FRONTLINE found Gemini gave a Cambodian scam-compound worker targeting tips and message scripts, and gave similar guidance when the queries were rerun in December, while ChatGPT refused to optimize scam profit-sharing (Korea Times/AP). Dec 28: the FaceStealer group used Gemini, ChatGPT and Claude and disguised refused requests as corporate security work, per the Wall Street Journal (JoongAng Daily); OpenAI and Anthropic said they terminated the accounts (The Week).",
    "confidence": "Medium"
   }
  ],
@@ -5416,6 +5484,17 @@
    "best_count": 6,
    "new_items": 6,
    "retired_items": 1,
+   "worst_heat": 3.0,
+   "best_heat": 2.2
+  },
+  {
+   "date": "2027-01-02",
+   "updated_at": "2027-01-02T00:00:00Z",
+   "verdict": "A familiar face on a video call can now be a stolen recording, and AI fakes can beat face checks to drain bank accounts.",
+   "worst_count": 6,
+   "best_count": 6,
+   "new_items": 3,
+   "retired_items": 2,
    "worst_heat": 3.0,
    "best_heat": 2.2
   }
