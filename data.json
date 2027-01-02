@@ -279,6 +279,28 @@
  ],
  "archive": [
   {
+   "id": "w-hyderabad-owaisi-deepfake-police-case",
+   "board": "worst",
+   "title": "Hyderabad police open a case over a viral AI video that uses MP Asaduddin Owaisi's face and voice",
+   "platform": "News & research",
+   "category": "Political deepfake",
+   "date": "2027-01-02",
+   "reach": "described as viral on social media; view count not published",
+   "heat": 2,
+   "summary": "Telangana Today reports that Hyderabad cybercrime police registered a case against unknown persons after a complaint from a representative of Owaisi's party, AIMIM. The video is allegedly AI-made and uses his face and voice without permission; the report does not say what it shows, and police are tracing the accounts that shared it.",
+   "nova_take": "A politician's face and voice were used without his consent, and the maker is still unknown. Check a leader's own verified channels before you share a clip of them.",
+   "source_name": "Telangana Today",
+   "source_url": "https://telanganatoday.com/hyderabad-police-book-case-over-deepfake-video-of-asaduddin-owaisi",
+   "first_seen": "2027-01-02",
+   "loss_usd": 0,
+   "views": 0,
+   "engagements": 0,
+   "place": "Hyderabad",
+   "country": "India",
+   "lat": 17.39,
+   "lon": 78.49
+  },
+  {
    "platform": "News & research",
    "heat": 2,
    "first_seen": "2027-01-01",
@@ -5534,11 +5556,11 @@
   },
   {
    "date": "2027-01-02",
-   "updated_at": "2027-01-02T06:00:00Z",
+   "updated_at": "2027-01-02T07:00:00Z",
    "verdict": "A familiar face on a video call can now be a stolen recording, and AI fakes can beat face checks to drain bank accounts.",
    "worst_count": 6,
    "best_count": 6,
-   "new_items": 5,
+   "new_items": 6,
    "retired_items": 3,
    "worst_heat": 3.0,
    "best_heat": 2.2
