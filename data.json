@@ -185,9 +185,32 @@
    "rank": 2
   },
   {
-   "id": "b-pakistan-sc-forensic-video-evidence",
+   "id": "b-up-stf-kamal-yojana-deepfake-10-arrests",
    "board": "best",
    "rank": 3,
+   "title": "Police in Uttar Pradesh arrest 10 people accused of spreading deepfake videos about a state aid scheme for women",
+   "platform": "News & research",
+   "category": "Arrest & takedown",
+   "date": "2027-01-02",
+   "reach": "10 arrested and 10 phones recovered; views not published",
+   "heat": 2,
+   "summary": "Aaj Tak reports on Jan 2 that the state's Special Task Force and Lucknow's Hazratganj police arrested 10 people from different districts over AI-made deepfake videos shared on Facebook and X. The videos falsely said a court had ordered women to return money from the chief minister's aid scheme with interest. The charges have not been tested in court.",
+   "nova_take": "The fake was aimed at women who depend on the money. Police moved from complaint to arrests within days. Check any claim about benefits on the official scheme site before you pass it on.",
+   "source_name": "Aaj Tak",
+   "source_url": "https://www.aajtak.in/uttar-pradesh/story/up-stf-cm-kamal-yojana-ai-deepfake-video-10-arrests-ntc-apdy-rptc-2736771-2027-01-02",
+   "first_seen": "2027-01-02",
+   "loss_usd": 0,
+   "views": 0,
+   "engagements": 0,
+   "place": "Lucknow",
+   "country": "India",
+   "lat": 26.85,
+   "lon": 80.95
+  },
+  {
+   "id": "b-pakistan-sc-forensic-video-evidence",
+   "board": "best",
+   "rank": 4,
    "title": "Pakistan's Supreme Court orders forensic checks before video evidence can be trusted, as AI makes recordings easier to fake",
    "platform": "News & research",
    "category": "Court & evidence",
@@ -210,7 +233,7 @@
   {
    "id": "b-malaysia-cybercrimes-act-deepfakes",
    "board": "best",
-   "rank": 4,
+   "rank": 5,
    "title": "Malaysia's new cybercrime law makes sharing deepfakes to commit a crime punishable by up to seven years in prison from January 1",
    "platform": "News & research",
    "category": "Law & policy",
@@ -233,7 +256,7 @@
   {
    "id": "b-korea-defense-fact-check-radar",
    "board": "best",
-   "rank": 5,
+   "rank": 6,
    "title": "South Korea's Defense Ministry opens a public tip center to catch false military claims, including AI images and deepfake videos",
    "platform": "News & research",
    "category": "Law & policy",
@@ -252,7 +275,9 @@
    "country": "South Korea",
    "lat": 37.57,
    "lon": 126.98
-  },
+  }
+ ],
+ "archive": [
   {
    "platform": "News & research",
    "heat": 2,
@@ -262,7 +287,6 @@
    "engagements": 0,
    "id": "b-california-ab686-election-deepfake-extension",
    "board": "best",
-   "rank": 6,
    "title": "California keeps its election deepfake law alive until 2031 instead of letting it expire on January 1",
    "category": "Law & policy",
    "date": "2027-01-01",
@@ -274,10 +298,9 @@
    "place": "Sacramento",
    "country": "United States",
    "lat": 38.58,
-   "lon": -121.49
-  }
- ],
- "archive": [
+   "lon": -121.49,
+   "retired": "2027-01-02"
+  },
   {
    "id": "b-california-ai-transparency-act-platform-labels",
    "board": "best",
@@ -5511,12 +5534,12 @@
   },
   {
    "date": "2027-01-02",
-   "updated_at": "2027-01-02T05:00:00Z",
+   "updated_at": "2027-01-02T06:00:00Z",
    "verdict": "A familiar face on a video call can now be a stolen recording, and AI fakes can beat face checks to drain bank accounts.",
    "worst_count": 6,
    "best_count": 6,
-   "new_items": 4,
-   "retired_items": 2,
+   "new_items": 5,
+   "retired_items": 3,
    "worst_heat": 3.0,
    "best_heat": 2.2
   }
