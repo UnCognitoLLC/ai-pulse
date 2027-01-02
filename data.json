@@ -279,6 +279,28 @@
  ],
  "archive": [
   {
+   "id": "w-ukraine-ai-soldiers-surrender-appeals-jan2",
+   "board": "worst",
+   "title": "AI videos of fake Ukrainian soldiers urge real troops to desert or surrender",
+   "platform": "TikTok",
+   "category": "Military deepfake",
+   "date": "2027-01-02",
+   "reach": "reach not published",
+   "heat": 2,
+   "summary": "Ukraine's Centre for Countering Disinformation said on Jan 2 that AI-made videos show invented soldiers describing 'senseless losses' and urging others to go absent without leave or surrender. The clips appear first as posts from supposedly Ukrainian TikTok accounts, then spread through Russian Telegram channels; the centre points to blurred facial expressions and unnatural vocal intonation.",
+   "nova_take": "These soldiers do not exist, and they are asking real ones to lay down their arms. The target is the troops and the families who wait for news of them.",
+   "source_name": "LB.ua",
+   "source_url": "https://en.lb.ua/news/2027/01/02/57278_russia_spreads_ai_videos_fake.html",
+   "first_seen": "2027-01-02",
+   "loss_usd": 0,
+   "views": 0,
+   "engagements": 0,
+   "place": "Kyiv",
+   "country": "Ukraine",
+   "lat": 50.45,
+   "lon": 30.52
+  },
+  {
    "id": "w-naravane-youtube-channel-deepfake-audio",
    "board": "worst",
    "title": "Doctored video has India's former army chief say his new YouTube channel will expose the Modi government",
@@ -5600,11 +5622,11 @@
   },
   {
    "date": "2027-01-02",
-   "updated_at": "2027-01-02T15:00:00Z",
+   "updated_at": "2027-01-02T16:00:00Z",
    "verdict": "A familiar face on a video call can now be a stolen recording, and AI fakes can beat face checks to drain bank accounts.",
    "worst_count": 6,
    "best_count": 6,
-   "new_items": 8,
+   "new_items": 9,
    "retired_items": 3,
    "worst_heat": 3.0,
    "best_heat": 2.2
