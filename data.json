@@ -279,6 +279,28 @@
  ],
  "archive": [
   {
+   "id": "w-naravane-youtube-channel-deepfake-audio",
+   "board": "worst",
+   "title": "Doctored video has India's former army chief say his new YouTube channel will expose the Modi government",
+   "platform": "News & research",
+   "category": "Military deepfake",
+   "date": "2027-01-02",
+   "reach": "reach not published",
+   "heat": 1,
+   "summary": "Gujarat Samachar reports that a clip of retired General M.M. Naravane uses fabricated audio over his genuine New Year video launching a YouTube channel. Three Pakistan-based accounts were flagged to India's IT ministry. The report does not describe the technical tests used.",
+   "nova_take": "The launch video was real and the words were not. A general's own footage now carries someone else's message. Check the original channel before you believe the clip.",
+   "source_name": "Gujarat Samachar",
+   "source_url": "https://english.gujaratsamachar.com/news/national/fact-check-deepfake-video-falsely-claims-ex-army-chief-naravane-launched-youtube-channel-to-expose-modi-government-54633470796",
+   "first_seen": "2027-01-02",
+   "loss_usd": 0,
+   "views": 0,
+   "engagements": 0,
+   "place": "New Delhi",
+   "country": "India",
+   "lat": 28.61,
+   "lon": 77.21
+  },
+  {
    "id": "w-hyderabad-cardiologist-health-app-deepfake",
    "board": "worst",
    "title": "Deepfake videos copy a Hyderabad heart doctor's face and voice to sell a health app",
@@ -5578,11 +5600,11 @@
   },
   {
    "date": "2027-01-02",
-   "updated_at": "2027-01-02T13:00:00Z",
+   "updated_at": "2027-01-02T14:00:00Z",
    "verdict": "A familiar face on a video call can now be a stolen recording, and AI fakes can beat face checks to drain bank accounts.",
    "worst_count": 6,
    "best_count": 6,
-   "new_items": 7,
+   "new_items": 8,
    "retired_items": 3,
    "worst_heat": 3.0,
    "best_heat": 2.2
