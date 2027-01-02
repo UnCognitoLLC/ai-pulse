@@ -411,6 +411,28 @@
    "lon": 104.92
   },
   {
+   "id": "b-bang-chan-us-discovery-deepfake-posters",
+   "board": "best",
+   "title": "K-pop star Bang Chan asks a US court to make Google and Comcast identify who posted deepfakes putting racist remarks in his mouth",
+   "platform": "X",
+   "category": "Court action",
+   "date": "2026-12-30",
+   "reach": "reach not published",
+   "heat": 2,
+   "summary": "Allkpop reports that the Stray Kids leader filed a request on Dec 30 in the US District Court for the Northern District of California for Google and Comcast records on two users he is suing in Seoul. The manipulated clips, posted on X in May 2025, made it look as if he was making offensive and racist remarks.",
+   "nova_take": "Anonymous posters are not out of reach. The request asks the companies behind the accounts for names. This is a filing, not a ruling, and the clips went up more than a year and a half ago.",
+   "source_name": "allkpop",
+   "source_url": "https://allkpop.com/article/2027/01/stray-kids-bang-chan-seeks-google-and-comcast-records-to-unmask-deepfake-posters",
+   "first_seen": "2027-01-02",
+   "loss_usd": 0,
+   "views": 0,
+   "engagements": 0,
+   "place": "San Francisco",
+   "country": "United States",
+   "lat": 37.77,
+   "lon": -122.42
+  },
+  {
    "id": "b-california-sb1111-digital-replica-voice",
    "board": "best",
    "title": "California law puts AI copies of a person's voice under its likeness and impersonation rules from January 1",
@@ -5489,11 +5511,11 @@
   },
   {
    "date": "2027-01-02",
-   "updated_at": "2027-01-02T03:00:00Z",
+   "updated_at": "2027-01-02T04:00:00Z",
    "verdict": "A familiar face on a video call can now be a stolen recording, and AI fakes can beat face checks to drain bank accounts.",
    "worst_count": 6,
    "best_count": 6,
-   "new_items": 3,
+   "new_items": 4,
    "retired_items": 2,
    "worst_heat": 3.0,
    "best_heat": 2.2
